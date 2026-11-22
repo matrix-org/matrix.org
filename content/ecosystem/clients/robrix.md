@@ -2,7 +2,7 @@
 title = "Robrix"
 
 [extra]
-thumbnail = "robrix.png"
+thumbnail = "robrix.avif"
 maintainer = "Project Robius"
 maturity = "Beta"
 repo = "https://github.com/project-robius/robrix"
