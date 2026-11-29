@@ -8,6 +8,7 @@ maturity = "Alpha"
 repo = "https://github.com/Luxuride/singularity"
 matrix_room = "#singularity:matrix.luxuride.eu"
 licence = "GPL-3.0"
+featured = false
 
 [extra.features.1stable]
 e2ee = "supported"

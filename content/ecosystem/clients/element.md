@@ -5,12 +5,14 @@ title = "Element Web / Desktop"
 thumbnail = "element.svg"
 maintainer = "Element Creations Ltd."
 maturity = "Stable"
-repo = "https://github.com/element-hq/element-web"
+website = "https://element.io"
+docs = "https://element.io/de/user-guide"
 matrix_room = "#element-web:matrix.org"
+repo = "https://github.com/element-hq/element-web"
 licence = "AGPL-3.0 OR GPL-3.0 OR Element Commercial License"
+screenshots = ["element-web-screenshot.avif"]
 featured = true
 featured_order = 1
-screenshots = ["element-web-screenshot.avif"]
 good_for = "New users and those coming from Slack or Teams"
 
 [extra.features.1stable]
