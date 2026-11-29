@@ -1,4 +1,40 @@
 [[bridges]]
+name = "Lightning"
+maintainer = "Jersey"
+summary = """
+Lightning is an open-source bridge bot and bot framework which supports
+Discord, Spacebar, Harmony, Fluxer, Stoat, Telegram, Matrix, IRC, Osmium,
+Matterbridge's API, and its own REST API. Its Stoat support handles replies,
+reactions, typing indicators, and embed translation, in addition to most other
+chat features.
+
+Additionally, Bolt is provided as a free hosted version, supporting Stoat in
+addition to the many other platforms listed above.
+"""
+maturity = "Beta"
+language = "Go"
+license = "MIT"
+docs = "https://williamhorning.dev/lightning/bridge"
+repo = "https://codeberg.org/jersey/lightning"
+room = "#lightning:ineedmore.money"
+featured = false
+privilege.platform = "Admin"
+privilege.matrix = "Room Admin"
+[bridges.supports]
+direct_messages = false
+channels = true
+formatted_text = true
+message_media = true
+replies = true
+mentions = true
+threads = false
+redactions = true
+editing = true
+reactions = true
+presence = false
+typing_notifications = true
+
+[[bridges]]
 name = "matrix-appservice-revolt"
 maintainer = "Austin Huang"
 summary = "Bridges Stoat (previously called Revolt) and Matrix via the Application Service API."
