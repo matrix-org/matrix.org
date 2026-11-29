@@ -127,7 +127,8 @@
                         "other_linux_link": {
                             "type": "string"
                         }
-                    }
+                    },
+                    "additionalProperties": false
                 }
             },
             "additionalProperties": false,
