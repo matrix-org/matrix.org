@@ -9,7 +9,6 @@ licence = "Apache-2.0"
 repo = "https://github.com/matrix-axon/matrix-axon"
 website = "https://matrix-axon.github.io/matrix-axon/"
 matrix_room = "#axon-support:bostoncoop.net"
-latest_release = "2026-10-07"
 featured = false
 screenshots = ["axon-web.png", "axon-tui.png"]
 good_for = "Self-hosters who want one encrypted, searchable archive across several Matrix accounts"
