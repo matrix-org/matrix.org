@@ -89,6 +89,11 @@ website = "https://meedio.me/"
 logo = "meedio.png"
 
 [[silver]]
+name = "Nordeck IT + Consulting"
+website = "https://nordeck.net/"
+logo = "nordeck.svg"
+
+[[silver]]
 name = "Pangea Chat"
 website = "https://pangea.chat/"
 logo = "pangea-chat.svg"
