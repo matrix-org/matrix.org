@@ -182,7 +182,6 @@ image_packs = "unknown"
 voip_matrixrtc = "unknown"
 sliding_sync = "unknown"
 
-
 [extra.packages]
 windows_installer = "https://example.com/download"
 macos_installer = "https://example.com/download"
@@ -207,6 +206,9 @@ Supercharge your communications with Example Client.
 - For `extra.features`, see the descriptions in [clients.html](/templates/macros/clients.html)
 - All of the properties under `extra.packages` are optional: only add the installation methods your project supports!
     - In case your option is not available please let us know by opening an issue.
+
+Our CI will validate your data against [our schema](/content/ecosystem/clients/schema.json).
+If one of the fields is not applicable to your project, please set an empty value rather than removing it from the file entirely.
 
 ### Bridges
 
