@@ -5,11 +5,11 @@ title = "Tesseract"
 thumbnail = "tesseract.svg"
 maintainer = "Marco Alvarez"
 licence = "GPL-3.0-or-later"
-latest_release = "2026-07-31"
 maturity = "Alpha"
 repo = "https://github.com/surakin/tesseract"
 website = "https://surakin.github.io/tesseract"
 matrix_room = "#tesseract-client:matrix.org"
+featured = false
 good_for = "A native desktop client built on the matrix-rust-sdk."
 
 [extra.features.1stable]

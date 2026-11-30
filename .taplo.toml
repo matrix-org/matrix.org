@@ -1,0 +1,5 @@
+[[rule]]
+include = ["content/ecosystem/clients/*.toml"]
+
+[rule.schema]
+path = "./content/ecosystem/clients/schema.json"

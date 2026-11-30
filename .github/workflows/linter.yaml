@@ -9,19 +9,18 @@ permissions:
   contents: read
 
 jobs:
-  run:
+  typos:
     name: Spell Check with Typos
     runs-on: ubuntu-latest
     steps:
-    - name: Checkout Actions Repository
-      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      with:
-        persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-    - name: Check spelling
-      uses: crate-ci/typos@276087d9a4f06398b3e04825487805e2d7375888 # v1.52.2
+      - name: Check spelling
+        uses: crate-ci/typos@276087d9a4f06398b3e04825487805e2d7375888 # v1.52.2
 
-  rumdl-check:
+  rumdl:
     name: Lint Markdown with rumdl
     runs-on: ubuntu-latest
     steps:
@@ -33,3 +32,31 @@ jobs:
           version: "0.1.2"
           config: .rumdl.toml
           report-type: annotations
+
+  taplo:
+    name: Lint Ecosystem with taplo
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Extract ecosystem frontmatter
+        run: |
+          cd content/ecosystem/clients
+          for f in *.md
+          do
+            sed -Ez 's/\+{3}\n(.+)\n\+{3}\n.*/\1/' "$f" > "$(basename -s md $f)"toml
+          done
+          rm _index.toml
+          cd -
+
+      - name: check TOML compliance
+        uses: docker://docker.io/tamasfe/taplo:latest
+        with:
+          args: check
+
+      - name: lint the formatting
+        uses: docker://docker.io/tamasfe/taplo:latest
+        with:
+          args: format --check --diff

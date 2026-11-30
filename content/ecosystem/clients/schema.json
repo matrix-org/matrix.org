@@ -1,0 +1,173 @@
+{
+    "properties": {
+        "extra": {
+            "properties": {
+                "thumbnail": {
+                    "type": "string"
+                },
+                "maintainer": {
+                    "type": "string"
+                },
+                "maturity": {
+                    "enum": [
+                        "Stable",
+                        "Beta",
+                        "Alpha",
+                        "Obsolete"
+                    ],
+                    "type": "string"
+                },
+                "website": {
+                    "$ref": "#/$defs/url"
+                },
+                "docs": {
+                    "$ref": "#/$defs/url"
+                },
+                "matrix_room": {
+                    "type": "string"
+                },
+                "repo": {
+                    "$ref": "#/$defs/url"
+                },
+                "licence": {
+                    "type": "string"
+                },
+                "screenshots": {
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "featured": {
+                    "type": "boolean"
+                },
+                "featured_order": {
+                    "type": "number"
+                },
+                "good_for": {
+                    "type": "string"
+                },
+                "features": {
+                    "properties": {
+                        "1stable": {
+                            "e2ee": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "spaces": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "voip_1to1": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "threads": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "sso": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "voip_jitsi": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "multi_account": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "multi_language": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "oauth": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "invisible_crypto": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "image_packs": {
+                                "$ref": "#/$defs/feature"
+                            }
+                        },
+                        "2experimental": {
+                            "voip_matrixrtc": {
+                                "$ref": "#/$defs/feature"
+                            },
+                            "sliding_sync": {
+                                "$ref": "#/$defs/feature"
+                            }
+                        }
+                    },
+                    "additionalProperties": false
+                },
+                "packages": {
+                    "properties": {
+                        "windows_installer": {
+                            "type": "string"
+                        },
+                        "macos_installer": {
+                            "type": "string"
+                        },
+                        "google_play_store.app_id": {
+                            "type": "string"
+                        },
+                        "f_droid.app_id": {
+                            "type": "string"
+                        },
+                        "apple_app_store": {
+                            "properties": {
+                                "app_id": {
+                                    "type": "string"
+                                },
+                                "org": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "flathub.app_id": {
+                            "type": "string"
+                        },
+                        "webapp": {
+                            "type": "string"
+                        },
+                        "other_linux_link": {
+                            "type": "string"
+                        }
+                    },
+                    "additionalProperties": false
+                }
+            },
+            "additionalProperties": false,
+            "minProperties": 12,
+            "required": [
+                "thumbnail",
+                "maintainer",
+                "maturity",
+                "website",
+                "docs",
+                "matrix_room",
+                "repo",
+                "licence",
+                "screenshots",
+                "featured",
+                "features",
+                "packages"
+            ]
+        }
+    },
+    "required": [
+        "title",
+        "extra"
+    ],
+    "title": "Client",
+    "type": "object",
+    "$defs": {
+        "url": {
+            "type": "string",
+            "pattern": "^(https:\/\/)?([a-zA-Z0-9-]+.)+[a-zA-Z]{2,}(:[0-9]{1,5})?(\/.*)?$"
+        },
+        "feature": {
+            "enum": [
+                "unsupported",
+                "partial",
+                "supported",
+                "unknown"
+            ],
+            "type": "string"
+        }
+    }
+}
