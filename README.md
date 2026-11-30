@@ -43,5 +43,8 @@ zola serve
 Zola will build the website and start a web server, usually at
 <http://127.0.0.1:1111>
 
+The country outlines on the front page are generated. To see them locally, run
+`python3 contrib/generate_region_maps.py` (Python 3.11 or newer) once before.
+
 ¹ This is the Zola version that is being used to build the website in CI.
 See [`./.github/workflows/zola.yml`](./.github/workflows/zola.yml).
