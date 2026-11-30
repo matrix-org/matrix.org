@@ -106,7 +106,7 @@ As your community grows and you start to recruit trusted members to help share t
 
 You can make your CoC visible by linking to it from in the room topic (see the room Settings), or pinning a message in your room (write a message and then choose "pin").
 
-If you are not sure how to create a CoC, you may find it helpful to read [the matrix.org code of conduct](https://matrix.org/legal/code-of-conduct/).
+If you are not sure how to create a CoC, you may find it helpful to read [the Matrix.org code of conduct](@/legal/code-of-conduct.md).
 
 In addition to a CoC, we recommend writing a set of policies that explain what actions the moderation team will take in each circumstance. This will help the team to behave consistently and with clarity and confidence. You may want to share this policy with the room members, or keep it private to the moderation team.
 
