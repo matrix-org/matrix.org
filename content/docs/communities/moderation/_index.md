@@ -160,7 +160,7 @@ You can kick a user by clicking on their icon and choosing "Remove from room" (o
 
 Banning someone removes them from the room and means they are not able to re-join even if it is a public room. You may decide to ban someone permanently, or give someone a timed ban. At the moment, there is not great tooling for timed bans, so you will need to set yourself a reminder and manually unban them when the time expires.
 
-You can ban a user by clicking on their icon and choosing "Remove from room" (or similar) in your Matrix client, or using the `!draupnir ban @user:example.com` command in Draupnir, or a similar command in a different bot. Most bots allow providing a reason for the ban, which can be used to give instructions or explain the action.
+You can ban a user by using the `!draupnir ban @user:example.com` command in Draupnir, or a similar command in a different bot. Most bots allow providing a reason for the ban, which can be used to give instructions or explain the action.
 
 ### Alt accounts
 
