@@ -223,6 +223,6 @@ If you'd like to learn more about trust and safety, we recommend the IFTAS [Comm
 
 ## Credits and contributing to this document
 
-This document was written by members of the Trust and Safety Research and Documentation Working Group: Andy Balaam, Dustin, Andy Piper, Andy Moise, and others.
+This document was written by members of the [Trust and Safety Research and Documentation Working Group](@/foundation/working-groups/trust-safety-research-documentation.md): Andy Balaam, Dustin, Andy Piper, Andy Moise, and others.
 
 If you'd like to help improve it, please contact us in our working group Matrix room, [#tns-rnd-wg-office:neko.dev](https://matrix.to/#/%23tns-rnd-wg-office:neko.dev). See you there!
