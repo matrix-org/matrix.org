@@ -31,7 +31,7 @@ Coming up:
 * Automated tools that can help (moderation bots, policy servers)
 * How to care for yourself and your moderation team
 
-This document was written by volunteers, and is always a work in progress. If you'd like to submit proposed changes or find out about joining the T&S R&D working group, you can contact us in our Matrix room: [#tns-rnd-wg-office:neko.dev](https://matrix.to/#/#tns-rnd-wg-office:neko.dev)
+This document was written by volunteers, and is always a work in progress. If you'd like to submit proposed changes or find out about joining the T&S R&D working group, you can contact us in our Matrix room: [#tns-rnd-wg-office:neko.dev](https://matrix.to/#/%23tns-rnd-wg-office:neko.dev)
 
 ## Getting started
 
