@@ -82,7 +82,7 @@ In the room's settings, you can control what is possible for users with differen
 
 ![Screenshot showing UI for configuring moderators](howto3.webp)
 
-![Screenshot showing UI for configuring moderators](mod1.webp)
+![Screenshot showing UI for configuring moderators](howto4.webp)
 
 ![Screenshot showing UI for configuring moderators](mod2.webp)
 
