@@ -5,11 +5,13 @@ title = "Voyage"
 thumbnail = "voyage.svg"
 maintainer = "nv"
 maturity = "Beta"
-repo = "https://github.com/VoyageClient/Voyage"
+website = ""
+docs = ""
 matrix_room = "#voyage:matrix.org"
+repo = "https://github.com/VoyageClient/Voyage"
 licence = "AGPL-3.0-or-later"
-featured = false
 screenshots = ["voyage-screenshot-room-list.png", "voyage-screenshot-timeline.png"]
+featured = false
 
 [extra.features.1stable]
 e2ee = "supported"
