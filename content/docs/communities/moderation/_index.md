@@ -201,7 +201,7 @@ If you use The Matrix Foundation's policy server, the rules it uses to block har
 
 ### Technical details
 
-The servers in a room know which policy server to consult by looking for a specific "state event" in the room. If you use the foundation's setup bot, it will create this event automatically. You can change your mind about using a policy server, or change to use a different policy server by updating the `m.room.policy` state event. See [MSC4284](https://github.com/matrix-org/matrix-spec-proposals/pull/4284) for more details.
+The servers in a room know which policy server to consult by looking for a specific "state event" in the room. If you use the Foundation's setup bot, it will create this event automatically. You can change your mind about using a policy server, or change to use a different policy server by updating the `m.room.policy` state event. See [MSC4284](https://github.com/matrix-org/matrix-spec-proposals/pull/4284) for more details.
 
 ## Self care
 
