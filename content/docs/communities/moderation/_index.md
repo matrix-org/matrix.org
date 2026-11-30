@@ -197,7 +197,7 @@ This way of working means policy servers need to integrate closely with the home
 
 You can self-host your own policy server by following the instructions under "Deploying" on the [policyserv](https://github.com/matrix-org/policyserv#deploying) page, but the easiest option is to use the policy server set up by The Matrix Foundation. To do this, follow the instructions for "Usage" on the [policyserv-setup-bot](https://github.com/matrix-org/policyserv-setup-bot#usage) page.
 
-If you use the Matrix Foundation's policy server, the rules it uses to block harmful content are controlled by the foundation, aligned with the rules used in the foundation's official rooms. If you choose to self-host, you can control exactly what rules are used.
+If you use The Matrix Foundation's policy server, the rules it uses to block harmful content are controlled by the Foundation, aligned with the rules used in the Foundation's official rooms. If you choose to self-host, you can control exactly what rules are used.
 
 ### Technical details
 
