@@ -195,7 +195,7 @@ Policy servers provide an additional layer of protection that can apply before m
 
 This way of working means policy servers need to integrate closely with the homeserver to evaluate message content before it is sent, making them a little more complex to set up than moderation bots. Where policy servers really shine is protecting rooms against active, automated attacks. The Matrix Foundation [recommends](https://matrix.org/blog/2025/12/policyserv/) using both bots and policy servers to protect public rooms.
 
-You can self-host your own policy server by following the instructions under "Deploying" on the [policyserv](https://github.com/matrix-org/policyserv#deploying) page, but the easiest option is to use the policy server set up by the Matrix Foundation. To do this, follow the instructions for "Usage" on the [policyserv-setup-bot](https://github.com/matrix-org/policyserv-setup-bot#usage) page.
+You can self-host your own policy server by following the instructions under "Deploying" on the [policyserv](https://github.com/matrix-org/policyserv#deploying) page, but the easiest option is to use the policy server set up by The Matrix Foundation. To do this, follow the instructions for "Usage" on the [policyserv-setup-bot](https://github.com/matrix-org/policyserv-setup-bot#usage) page.
 
 If you use the Matrix Foundation's policy server, the rules it uses to block harmful content are controlled by the foundation, aligned with the rules used in the foundation's official rooms. If you choose to self-host, you can control exactly what rules are used.
 
