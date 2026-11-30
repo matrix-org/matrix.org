@@ -62,7 +62,7 @@ Create your room and your client will move you to it. In the room info you can f
 
 So you have a public room! Now what? There are a number of ways people can discover public rooms:
 
-* To be listed in your homeserver's room directory, enable "Publish this room to the public in the room directory?" in your room settings. But, depending on your server, this may not do anything: some homeservers have specific application processes. For example, to apply to be listed on matrix\.org's room directory, use [this form](https://matrix.org/homeserver/room-directory/).
+* To be listed in your homeserver's room directory, enable "Publish this room to the public in the room directory?" in your room settings. But, depending on your server, this may not do anything: some homeservers have specific application processes. For example, to apply to be listed on matrix\.org's room directory, use [this form](@/homeserver/room_directory.md).
 * If you want to share a link to your room, use the format `https://matrix.to/#/#my-community:matrix.org`. Look for a "Copy link" button in the room info. (The `matrix.to` part is a web site that helps the person who clicks on the link to find the room within their own Matrix client.)
 * You can submit your room to [matrixrooms.info](https://matrixrooms.info/), which allows searching for public Matrix rooms.
 
