@@ -193,7 +193,7 @@ Bots are extremely useful and flexible tools for keeping your community safe, bu
 
 Policy servers provide an additional layer of protection that can apply before messages arrive at all. This means they can protect your room members from harmful content without waiting for it to arrive and then deleting it, potentially too late to prevent harm. They also allow additional levels of protection, such as muting users temporarily without kicking them from the room.
 
-This way of working means policy servers need to integrate closely with the homeserver to evaluate message content before it is sent, making them a little more complex to set up than moderation bots. Where policy servers really shine is protecting rooms against active, automated attacks. The Matrix Foundation [recommends](https://matrix.org/blog/2025/12/policyserv/) using both bots and policy servers to protect public rooms.
+This way of working means policy servers need to integrate closely with the homeserver to evaluate message content before it is sent, making them a little more complex to set up than moderation bots. Where policy servers really shine is protecting rooms against active, automated attacks. The Matrix Foundation [recommends](@/blog/2025/12/2025-12-17-policyserv.md) using both bots and policy servers to protect public rooms.
 
 You can self-host your own policy server by following the instructions under "Deploying" on the [policyserv](https://github.com/matrix-org/policyserv#deploying) page, but the easiest option is to use the policy server set up by The Matrix Foundation. To do this, follow the instructions for "Usage" on the [policyserv-setup-bot](https://github.com/matrix-org/policyserv-setup-bot#usage) page.
 
