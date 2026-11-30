@@ -45,7 +45,7 @@ From there, you will be offered an option to create a new room. Choose this and 
 
 ![Screenshot showing UI for creating a room](howto2.webp)
 
-If so, select "Public room". You will be given a field to create an alias, which is the human-readable name for your room on Matrix, rather than the random characters assigned as the room ID. This is how you will share the room and identify it to others. For example, the "Matrix HQ" room has alias `#matrix:matrix.org`.
+If so, select "Public room". You will be given a field to create an alias, which is the human-readable name for your room on Matrix, rather than the random characters assigned as the room ID. This is how you will share the room and identify it to others. For example, the "Matrix HQ" room has the alias `#matrix:matrix.org`.
 
 Note: the room alias includes a homeserver name, but this doesn't mean that your room lives "on" that homeserver. In fact, a room can have many aliases using different homeserver names. Matrix rooms are shared across the homeservers of all the users in the room, so even if the original homeserver disappears, the room continues as if nothing happened!
 
