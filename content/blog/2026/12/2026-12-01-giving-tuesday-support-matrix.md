@@ -33,7 +33,7 @@ A critical part of governance is also to promote a robust, participatory ecosyst
 
 On this [Giving Tuesday](https://en.wikipedia.org/wiki/GivingTuesday), we are turning to our most important stakeholders: you.
 
-The Matrix.org Foundation relies on the support of its community, its members and its donors to sustain its vibrant ecosystem, finance the homeserver, and support the Foundation’s other activities.
+The Matrix.org Foundation relies on the support of its community, its members and its donors to sustain its vibrant ecosystem, finance [the homeserver](@/homeserver/about.md), and support the Foundation’s other activities.
 
 This year we are putting out a call for greater participation in that ecosystem. If you use and love Matrix, and have the capacity to become an [individual member](https://donorbox.org/membership-303), we would welcome you. If your organisation relies on Matrix, encourage them to join as [organisational members](https://cryptpad.fr/form/#/2/form/view/j1+wOJVZWyrDKvGP-G1r-zEOI3a52j5Y22brxhrdcmM/). Members not only financially support the work of the Foundation, they help guide its direction.
 
