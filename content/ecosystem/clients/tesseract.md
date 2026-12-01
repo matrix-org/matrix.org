@@ -4,13 +4,15 @@ title = "Tesseract"
 [extra]
 thumbnail = "tesseract.svg"
 maintainer = "Marco Alvarez"
-licence = "GPL-3.0-or-later"
 maturity = "Beta"
-repo = "https://github.com/surakin/tesseract"
-website = "https://surakin.github.io/tesseract"
+website = ""
+docs = ""
 matrix_room = "#tesseract-client:matrix.org"
-good_for = "Users who prefer a native desktop client"
+repo = "https://github.com/surakin/tesseract"
+licence = "GPL-3.0-or-later"
 screenshots = ["tesseract-screenshot-light.avif", "tesseract-screenshot-dark.avif"]
+featured = false
+good_for = "Users who prefer a native desktop client"
 
 [extra.features.1stable]
 e2ee = "supported"
