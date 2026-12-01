@@ -24,6 +24,7 @@ It is published at <https://matrix.org/branding>.
 This means some user generated content, e.g. TWIM submissions, may but do not need to be fixed.
 
 In addition to our branding guidelines, we follow these guidelines:
+
 - For spelling, grammar, and punctuation, we prefer British English (en_GB) to other varieties of English, such as American English (en_US).
 - Differentiate between "Element" (clients, ideally specifically using the specific name) and "Element Creations (Ltd.)" by using the latter properly when meaning the company.
 
