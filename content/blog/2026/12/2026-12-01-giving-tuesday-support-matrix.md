@@ -9,7 +9,7 @@ category = ["Foundation"]
 
 {{youtube_player(video_id="Ama5JwAu08k")}}  
 
-Matrix stays independent because its community sustains it. This Giving Tuesday, we're asking you to help.
+Matrix stays independent because its community sustains it. This [Giving Tuesday](https://en.wikipedia.org/wiki/GivingTuesday), we're asking you to help.
 
 The Matrix.org Foundation believes you should have full control over your own communications. We are committed to supporting the freedom of the network, so we have made our protocol open, unencumbered and vendor-neutral. This has never been more important, as concerns grow about how [critical government data is stored](https://www.techradar.com/pro/microsoft-admits-it-would-have-to-let-trump-spy-on-eu-data-if-demanded) and who controls access to communications architecture. They underline one fundamental principle: if your capacity to communicate depends on infrastructure someone else controls, then your access can be limited by their laws and their decisions. For both governments and businesses, this is a question of risk management.
 
@@ -31,7 +31,7 @@ A critical part of governance is also to promote a robust, participatory ecosyst
 - **Grow adoption:** events, outreach, and nurturing the ecosystem itself.  
 - **Keep trust and safety strong:** keeping the open network healthy for the people on it.
 
-On this [Giving Tuesday](https://en.wikipedia.org/wiki/GivingTuesday), we are turning to our most important stakeholders: you.
+On this Giving Tuesday, we are turning to our most important stakeholders: you.
 
 The Matrix.org Foundation relies on the support of its community, its members and its donors to sustain its vibrant ecosystem, finance [the homeserver](@/homeserver/about.md), and support the Foundation’s other activities.
 
