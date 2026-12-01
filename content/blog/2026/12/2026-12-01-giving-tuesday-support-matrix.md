@@ -17,18 +17,11 @@ Matrix provides an alternative. The freedom to choose – your server, your clie
 
 <!-- more -->
 
-However, it still costs money to run. The Matrix.org Foundation exists to safeguard the independence of the protocol, and to ensure it is properly governed. The work ensures that the diverse voices of our community are heard, and no vendor can steer the standard for its own benefit. For the spec to remain usable, independent, and sustainable, the Foundation needs funding for:
+However, it still costs money to run. The Matrix.org Foundation exists to safeguard the independence of the protocol, and to ensure it is properly governed. The work ensures that the diverse voices of our community are heard, and no vendor can steer the standard for its own benefit. For the spec to remain usable, independent, and sustainable, the Foundation needs funding to:
 
-- **Maintenance:** keeping the organisation and the free matrix.org server running, every day.  
-- **Security:** audits, fixes, and coordinated disclosure.  
-- **Ecosystem health:** knowledge sharing, interoperability and shared resources that support companies building and using Matrix, as well as letting developers build polished apps on top of the spec.  
-- **Compliance and certification:** for example, meeting requirements like the European Union’s Cyber Resilience Act.
-
-A critical part of governance is also to promote a robust, participatory ecosystem.
-
-- **Protect and expand the protocol:** evolving the standard neutrally, in the open, for everyone.  
-- **Give everyone a voice:** including through our open Working Groups and active community.  
-- **Grow adoption:** events, outreach, and nurturing the ecosystem itself.  
+- **Protect and expand the protocol:** evolving the standard neutrally, in the open, for everyone, as well as managing security (audits, fixes, and coordinated disclosure) and compliance (e.g. meeting requirements like the European Union’s Cyber Resilience Act.)  
+- **Give everyone a voice:** sharing knowledge, supporting interoperability and gathering shared resources that support both companies building on Matrix, users and developers, mostly through our open Working Groups and active community.  
+- **Grow adoption:** events, outreach, showcases and nurturing the ecosystem itself.  
 - **Keep trust and safety strong:** keeping the open network healthy for the people on it.
 
 On this Giving Tuesday, we are turning to our most important stakeholders: you.
@@ -39,9 +32,9 @@ This year we are putting out a call for greater participation in that ecosystem.
 
 We also accept one-off [donations](https://donorbox.org/keep-matrix-exciting).
 
-Outside of that, our [Working Groups](@/foundation/working-groups/index.md) have an active role in shaping all of the Foundation’s work. If the focus of one appeals to you, we would welcome your participation! We are also shortly launching a Working Group on policy and governance.
+Outside of that, the Governing Board’s [Working Groups](@/foundation/working-groups/index.md) have an active role in shaping all of the Foundation’s work. If the focus of one appeals to you, we would welcome your participation! We are also shortly launching a Working Group on policy and governance.
 
-Finally, as Matrix deployments are increasingly becoming the backbone of communication across groups as diverse as civil servants, students, and communities, we are launching a newsletter to provide high-level updates from the Foundation. This does not replace [This Week in Matrix](/category/this-week-in-matrix/), which continues to be the weekly update on news from Matrix. Instead, the newsletter will come out less frequently, and contain updates on policy matters that impact on the Foundation, as well as events and other major news. It will be written to be accessible to non-developers. Sign up for it [here](https://matrix-foundation.getgrist.com/forms/untafSm2dLanzjDzHaoaHK/4).
+Finally, as Matrix deployments are increasingly becoming the backbone of communication across groups as diverse as civil servants, students, and communities, we are launching a newsletter to provide high-level updates from the Foundation. This does not replace [This Week in Matrix](/category/this-week-in-matrix/), which continues to be the weekly update on news from Matrix. Instead, the newsletter will come out less frequently, and contain updates on policy matters that impact on the Foundation, as well as events, new prominent deployments and other major news. It will be written to be accessible to non-developers. Sign up for it [here](https://matrix-foundation.getgrist.com/forms/untafSm2dLanzjDzHaoaHK/4).
 
 No vendor owns Matrix. Help keep it that way.
 
