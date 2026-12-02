@@ -361,6 +361,7 @@
                 color: #fff;
                 margin: 0;
                 line-height: 1.4;
+                overflow-wrap: anywhere;
             }
 
             .twim__latest-date {
@@ -404,7 +405,7 @@
 
         .blog-preview-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 28px;
             max-width: 60rem;
             margin: 0 auto 2rem auto;
