@@ -410,7 +410,7 @@
             margin: 0 auto 2rem auto;
             text-align: left;
 
-            @media (max-width: 59rem) {
+            @media (max-width: 62rem) {
                 grid-template-columns: 1fr;
             }
         }
@@ -418,7 +418,7 @@
         .blog-preview-card {
             border: 1px solid #3c3f44;
             border-radius: 14px;
-            padding: 28px;
+            padding: 28px 20px;
             display: flex;
             flex-direction: column;
             gap: 12px;
@@ -445,7 +445,7 @@
         .blog-preview-meta {
             display: flex;
             align-items: center;
-            gap: 0.75rem;
+            gap: 0.5rem;
             flex-wrap: wrap;
         }
 
