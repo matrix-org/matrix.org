@@ -17,7 +17,7 @@ featured = false
 [extra.features.1stable]
 e2ee = "supported"
 spaces = "supported"
-voip_1to1 = "supported"
+voip_1to1 = "unknown"
 threads = "supported"
 sso = "supported"
 voip_jitsi = "unsupported"
