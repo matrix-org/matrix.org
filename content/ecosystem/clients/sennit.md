@@ -5,10 +5,12 @@ title = "Sennit"
 thumbnail = "sennit.png"
 maintainer = "Eric Trenkel"
 maturity = "Beta"
-repo = "https://github.com/bostrot/sennit"
-website = "https://erictrenkel.com/apps/sennit/"
+website = "https://sennit.app"
+docs = ""
 matrix_room = "#sennit:matrix.aachen.dev"
+repo = "https://github.com/bostrot/sennit"
 licence = "AGPL-3.0-only"
+screenshots = []
 featured = false
 
 [extra.features.1stable]
@@ -21,8 +23,8 @@ voip_jitsi = "unsupported"
 multi_account = "unsupported"
 multi_language = "supported"
 oauth = "supported"
-invisible_crypto = "unknown"
-image_packs = "unsupported"
+invisible_crypto = "partial"
+image_packs = "partial"
 
 [extra.features.2experimental]
 voip_matrixrtc = "unsupported"
