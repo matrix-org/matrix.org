@@ -36,4 +36,4 @@ other_linux_link = "https://github.com/Haven-Organization/haven-desktop/releases
 webapp = "https://app.haven.software"
 +++
 
-A fork of Element Web and Desktop with Matrix-native social networking: profiles, a feed, groups, likes, reposts and quote posts. Includes many other community-focused features like banners, custom emoji and sticker packs.
+A fork of Element Web and Desktop with Matrix-native social networking: profiles, a feed, groups, likes, reposts and quote posts. Includes many other community-focused features like custom emoji and sticker packs, banners, and embedded webxdc & flash games.
