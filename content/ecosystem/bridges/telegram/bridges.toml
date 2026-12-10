@@ -24,3 +24,36 @@ redactions = true
 reactions = true
 editing = true
 read_receipts = false
+
+[[bridges]]
+name = "Lightning"
+maintainer = "Jersey"
+summary = """
+Lightning is an open-source bridge bot and bot framework which supports
+Discord, Spacebar, Harmony, Fluxer, Stoat, Telegram, Matrix, IRC, Osmium,
+Matterbridge's API, and its own REST API. Its Telegram support handles media
+proxying, stickers, typing indicators, and many other chat features.
+
+Additionally, Bolt is provided as a free hosted version, supporting Telegram in
+addition to the many other platforms listed above.
+"""
+maturity = "Beta"
+language = "Go"
+license = "MIT"
+docs = "https://williamhorning.dev/lightning/bridge"
+repo = "https://codeberg.org/jersey/lightning"
+room = "#lightning:ineedmore.money"
+featured = false
+privilege.platform = "User"
+privilege.matrix = "Room Admin"
+[bridges.supports]
+direct_messages = false
+groups = true
+channels = true
+message_media = true
+mentions = true
+threads = false
+redactions = true
+reactions = true
+editing = true
+read_receipts = false
