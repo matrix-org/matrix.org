@@ -27,7 +27,7 @@ voip_jitsi = "unsupported"
 multi_account = "unsupported"
 multi_language = "unsupported"
 oauth = "supported"
-invisible_crypto = "supported"
+invisible_crypto = "partial"
 image_packs = "partial"
 
 [extra.features.2experimental]
