@@ -35,6 +35,8 @@ sliding_sync = "supported"
 windows_installer = "https://github.com/surakin/tesseract/releases/latest"
 macos_installer = "https://github.com/surakin/tesseract/releases/latest"
 other_linux_link = "https://github.com/surakin/tesseract/releases/latest"
+flatpakref = "https://surakin.github.io/tesseract/io.github.surakin.Tesseract.flatpakref"
+
 +++
 
 A truly native desktop client built on the matrix-rust-sdk and native OS APIs, optimised for speed and low memory consumption.
