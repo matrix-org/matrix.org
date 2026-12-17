@@ -12,7 +12,9 @@ image = "https://matrix.org/blog/img/matrix-fosdem.png"
 
 ![Matrix at FOSDEM 2027](/blog/img/matrix-fosdem.png)
 
-It's almost time for another [FOSDEM](https://fosdem.org)! We've [already announced the Decentralised Messaging Devroom](@/blog/2026/10/2026-10-30-fosdem-devroom.md), and there have been some other updates about our plans if you’ve been following in [This Week in Matrix](/category/this-week-in-matrix/). Now, here's an update on all things Matrix at FOSDEM 2027: everything you need to know to plan your trip to Brussels!
+It's almost time for another [FOSDEM](https://fosdem.org)! We've [already announced the Decentralised Messaging Devroom](@/blog/2026/10/2026-10-30-fosdem-devroom.md), and there have been some other updates about our plans if you've been following in [This Week in Matrix](/category/this-week-in-matrix/). Now, here's an update on all things Matrix at FOSDEM 2027: everything you need to know to plan your trip to Brussels!
+
+As a quick snapshot: on Friday we'll have the community hackathon, we then move into the weekend with a stand at FOSDEM itself on Saturday and Sunday, and the Decentralised Messaging Devroom on Sunday. Read on for all of the details.
 
 <!-- more -->
 
