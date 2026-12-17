@@ -10,6 +10,8 @@ category = ["Events", "FOSDEM"]
 image = "https://matrix.org/blog/img/matrix-fosdem.png" 
 +++
 
+![Matrix at FOSDEM 2027](/blog/img/matrix-fosdem.png)
+
 It's almost time for another [FOSDEM](https://fosdem.org)! We've [already announced the Decentralised Messaging Devroom](@/blog/2026/10/2026-10-30-fosdem-devroom.md), and there have been some other updates about our plans if you’ve been following in [This Week in Matrix](/category/this-week-in-matrix/). Now, here's an update on all things Matrix at FOSDEM 2027: everything you need to know to plan your trip to Brussels!
 
 <!-- more -->
@@ -28,10 +30,14 @@ We'll livestream a show-and-tell episode of Matrix Live to wrap the hackathon (y
 
 We're also looking for a couple of sponsors to help us to make the day successful, please [get in touch](mailto:events-wg@matrix.org) if you're able to help!
 
-🕐️ Friday 29 January, 10:00 - 18:00 CET (local time)  
-🏢 [HSBXL](https://hsbxl.be/enter/), Rue Osseghem 53, 1080 Molenbeek  
-🎫 [Register and choose your topics here](https://matrix-foundation.getgrist.com/efbCjWkBjBhf/Matrix-Hackathon-Topics-and-Registrations)  
-💰 Sponsors welcome
+---
+
+🕐️ **When:** Friday 29 January, 10:00 - 18:00 CET (local time)  
+🏢 **Where:** [HSBXL](https://hsbxl.be/enter/), Rue Osseghem 53, 1080 Molenbeek  
+🎫 **Register:** [Register and choose your topics here](https://matrix-foundation.getgrist.com/efbCjWkBjBhf/Matrix-Hackathon-Topics-and-Registrations)  
+💰 **Sponsors wanted:** [contact us](mailto:events-wg@matrix.org)
+
+---
 
 ## Saturday, 30th & Sunday, 31st January - Booth
 
@@ -41,8 +47,12 @@ We're grateful to the FOSDEM organisers for [accepting our stand](https://fosdem
 
 As [previewed in TWIM](@/blog/2026/12/2026-12-04-twim.md#fosdem-2027-website), we also need volunteers to help run the stand (see: the wonderful humans in the photo above). If you've not done it before, don't worry: we'll show you what to do, and shifts are short. The main job is to share your passion for Matrix! [Volunteer signups are here](https://volunteer.matrix.org/fosdem-2027/), and feel free to drop in to [#events-wg:matrix.org](https://matrix.to/#/#events-wg:matrix.org) if you have questions.
 
-🕐️ Saturday 30 and Sunday 31 January 09:00 - 18:00 CET (local time)  
-🏢 Booth location to be announced [on FOSDEM's website](https://fosdem.org/2027/stands/)
+---
+
+🕐️ **When:** Saturday 30 and Sunday 31 January 09:00 - 18:00 CET (local time)  
+🏢 **Where:** Booth location will be announced [on FOSDEM's website](https://fosdem.org/2027/stands/)
+
+---
 
 ## Sunday, 31st January - Decentralised Messaging devroom
 
@@ -59,8 +69,12 @@ The Matrix talks include:
 
 There are also talks from our friends in the wider decentralised messaging community, so have a look at the [full schedule](https://fosdem.org/2027/schedule/track/decentralised-messaging/). If you can't make it to Brussels, talks are streamed and recorded, and we'll share links afterwards.
 
-🕐️ Sunday 31 January, 09:00 - 17:00 (local time)  
-🏢 Room H.1309 (Van Rijn)  
-📅 [Full schedule](https://fosdem.org/2027/schedule/track/decentralised-messaging/)
+---
+
+🕐️ **When:** Sunday 31 January, 09:00 - 17:00 CET (local time)  
+🏢 **Where:** Room H.1309 (Van Rijn)  
+📅 **Schedule:** [Decentralised Messaging track](https://fosdem.org/2027/schedule/track/decentralised-messaging/)
+
+---
 
 We look forward to seeing you in Brussels!
