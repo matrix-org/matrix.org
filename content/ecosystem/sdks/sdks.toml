@@ -675,3 +675,15 @@ purpose = ["bot"]
 description = """
 A simple, developer-friendly library to create powerful Matrix bots.
 """
+
+[[sdks]]
+name = "Matrix.RustSdk"
+maintainer = "Samuel Meenzen"
+maturity = "Beta"
+language = "C#"
+licence = "Apache-2.0"
+repository = "https://github.com/meenzen/Matrix"
+purpose = ["client", "bot"]
+description = """
+C# bindings for matrix-rust-sdk, with idiomatic .NET helpers on top.
+"""
