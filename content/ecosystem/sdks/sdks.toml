@@ -675,3 +675,15 @@ purpose = ["bot"]
 description = """
 A simple, developer-friendly library to create powerful Matrix bots.
 """
+
+[[sdks]]
+name = "RSMatrix"
+maintainer = "Robert Schili"
+maturity = "Beta"
+language = "C#"
+licence = "MIT"
+repository = "https://github.com/rschili/RSMatrix"
+purpose = ["client", "bot"]
+description = """
+A modern .NET client and bot SDK for Matrix with pure C# end-to-end encryption. Requires .NET 11+.
+"""
