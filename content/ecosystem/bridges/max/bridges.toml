@@ -1,0 +1,34 @@
+[[bridges]]
+name = "mautrix-max"
+maintainer = "papaklim"
+summary = """
+A multi-user Matrix-MAX puppeting bridge written in Go on top of
+[mautrix-go](https://github.com/mautrix/go) and a native binary WebSocket client
+(`pkg/maxgo`). Supports native Matrix E2EE (Megolm/Olm) with SAS verification,
+dedicated Matrix Spaces, rich media, polls, reactions, and on-demand Headless
+Chromium login.
+"""
+maturity = "Beta"
+language = "Go"
+license = "AGPL-3.0-or-later"
+docs = "https://github.com/papaklim/mautrix-max#readme"
+repo = "https://github.com/papaklim/mautrix-max"
+featured = false
+privilege.platform = "User"
+privilege.matrix = "Homeserver Admin"
+
+[bridges.supports]
+direct_messages = true
+groups = true
+channels = true
+formatted_text = true
+message_media = true
+replies = true
+redactions = true
+editing = true
+reactions = true
+presence = true
+typing_notifications = true
+read_receipts = true
+encryption = true
+history = true
