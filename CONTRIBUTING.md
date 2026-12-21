@@ -74,6 +74,8 @@ We ask that everybody who contributes to this project signs off their contributi
 
 We follow a simple 'inbound=outbound' model for contributions: the act of submitting an 'inbound' contribution means that the contributor agrees to license their contribution under the same terms as the project's overall 'outbound' license - in our case, this is Apache Software License v2 (see [LICENSE-Apache-2.0](./LICENSES/Apache-2.0.txt)) for code and Creative Commons Attribution-ShareAlike 4.0 International (see [LICENSE-CC-BY-SA](./LICENSES/CC-BY-SA-4.0.txt)) for other things, including text and graphics.
 
+In some cases, such as members' or projects' logos, the same licenses as the content produced by or for the Foundation may not be applicable. By submitting them to this repo, you affirm letting the Foundation use it for the purpose on the website, including your having the right to do so. Such contributions may indicate licenses diverging from the above. Each file added to this repository indicates its copyright and license information clearly using the method established by [REUSE](https://reuse.software/).
+
 In order to have a concrete record that your contribution is intentional and you agree to license it under the same terms as the project's license, we've adopted the same lightweight approach used by the [Linux Kernel](https://www.kernel.org/doc/html/latest/process/submitting-patches.html), [Docker](https://github.com/docker/docker/blob/master/CONTRIBUTING.md), and many other projects: the [Developer Certificate of Origin](https://developercertificate.org/) (DCO). This is a simple declaration that you wrote the contribution or otherwise have the right to contribute it to Matrix:
 
 ```
