@@ -206,20 +206,16 @@ members = [
     "crb",
     "Dustin",
     "Gnuxie",
-    "James Bot",
     "Jim",
-    "juliet",
-    "Max (TheDarkWizard)",
     "Meldane",
     "moise",
     "Nico",
-    "Niko",
     "SFaulken",
     "Sky",
     "Tobias Fella",
     "Travis Ralston",
 ]
-chairs = ["Andy Balaam", "Max (TheDarkWizard)"]
+chairs = ["Andy Balaam", "moise"]
 sponsor = "Nico"
 matrix_room_alias = "#tns-rnd-wg-office:neko.dev"
 email = ""
