@@ -90,3 +90,15 @@ repository = "https://github.com/syncloud/matrix"
 website = "https://syncloud.org"
 support_level = "Commercial"
 matrix_standard = true
+
+[[distributions]]
+name = "NixOS"
+description = "Combine NixOS modules to configure Synapse, PostgreSQL and Coturn in one system configuration."
+vendor = "NixOS contributors"
+maturity = "Stable"
+frameworks = ["Nix"]
+licence = "MIT"
+repository = "https://github.com/NixOS/nixpkgs"
+website = "https://wiki.nixos.org/wiki/Matrix"
+support_level = "Community"
+matrix_standard = true
