@@ -42,3 +42,34 @@ privilege.matrix = "Homeserver Admin" # Any of Homeserver Admin, Room Admin, Non
 direct_messages = true
 replies = true
 mentions = true
+
+[[bridges]]
+name = "Lightning"
+maintainer = "Jersey"
+summary = """
+Lightning is an open-source bridge bot and bot framework which supports
+Discord, Spacebar, Harmony, Fluxer, Stoat, Telegram, Matrix, IRC, Osmium,
+Matterbridge's API, and its own REST API.
+
+lightning supports IRCv3 support, and it will take advantage of many IRCv3
+features if advertised by the IRC network. This allows bridging replies,
+reactions, and text formatting in a nicer way. It also takes advantage of IRCv3
+draft standards such as RELAYMSG, which allows bridged users to appear natively
+on supported networks.
+
+Additionally, Bolt is provided as a free hosted version, supporting Libera.chat
+and OFTC as IRC networks, in addition to the many other platforms listed above.
+"""
+maturity = "Beta"
+language = "Go"
+license = "MIT"
+docs = "https://williamhorning.dev/lightning/bridge"
+repo = "https://codeberg.org/jersey/lightning"
+room = "#lightning:ineedmore.money"
+featured = false
+privilege.platform = "User"
+privilege.matrix = "Room Admin" # Any of Homeserver Admin, Room Admin, None
+[bridges.supports]
+direct_messages = false
+replies = true
+mentions = true
