@@ -1,6 +1,6 @@
-# SPDX-FileCopyrightText: 2025-2026 The Matrix.org Foundation
+# SPDX-FileCopyrightText: 2025, 2026 The Matrix.org Foundation
 #
-# SPDX-License-Identifier: CC-BY-SA-4.0
+# SPDX-License-Identifier: Apache-2.0
 
 name: Linters
 on:
