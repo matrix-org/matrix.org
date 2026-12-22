@@ -30,14 +30,14 @@ We'll livestream a show-and-tell episode of Matrix Live to wrap the hackathon (y
 
 ![HarHarLinks presenting something in the livestream from 2026](/blog/img/kim-matrix-live-2026.avif)
 
-We're also looking for a couple of sponsors to help us to make the day successful, please [get in touch](mailto:events-wg@matrix.org) if you're able to help!
+We're also looking for a couple of sponsors to help us to make the day successful, please [get in touch](mailto:events-wg@foundation.matrix.org) if you're able to help!
 
 ---
 
 🕐️ **When:** Friday 29 January, 10:00 - 18:00 CET (local time)  
 🏢 **Where:** [HSBXL](https://hsbxl.be/enter/), Rue Osseghem 53, 1080 Molenbeek  
 🎫 **Register:** [Register and choose your topics here](https://matrix-foundation.getgrist.com/efbCjWkBjBhf/Matrix-Hackathon-Topics-and-Registrations)  
-💰 **Sponsors wanted:** [contact us](mailto:events-wg@matrix.org)
+💰 **Sponsors wanted:** [contact us](mailto:events-wg@foundation.matrix.org)
 
 ---
 
