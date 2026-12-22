@@ -57,13 +57,13 @@ jobs:
           c=0
           while read -r diff_file; do
             if [ ! -f "$diff_file" ]; then echo "::debug::Skipping deleted file $diff_file"; continue; fi
-            echo "linting file $diff_file"
+            echo "::debug::linting file $diff_file"
             set +e
             reuse lint-file "$diff_file"
             c=$((c+$?))
             set -e
-            echo "linted file $diff_file"
+            echo "::debug::linted file $diff_file"
           done < <(gh pr -R ${{ github.repository }} diff $PR_NUMBER --name-only)
-          echo "$c"
+          echo "::debug::sum of exit codes: $c"
           test $c -gt 0 && echo "::error::Please make sure a license is declared for each file touched in this PR. See LICENSE.md" && exit 1
           exit 0
