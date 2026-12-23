@@ -1,0 +1,24 @@
+[[bridges]]
+name = "mautrix-mybb"
+maintainer = "AnARCHIS12"
+summary = "A two-way bridge between MyBB forums and Matrix, with nothing to install on the forum"
+maturity = "Alpha"
+language = "Go"
+license = "AGPL-3.0"
+repo = "https://github.com/AnARCHIS12/mautrix-mybb"
+featured = false
+privilege.platform = "Member account (personal mode) or read-only database access (mirror mode)"
+privilege.matrix = "Homeserver Admin"
+[bridges.supports]
+direct_messages = true
+channels = true
+formatted_text = true
+message_media = true
+replies = true
+mentions = false
+threads = true
+redactions = true
+editing = true
+reactions = false
+presence = false
+typing_notifications = false
