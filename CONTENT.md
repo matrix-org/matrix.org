@@ -266,6 +266,35 @@ website = "https://mymatrixserver.dev"
 room = "#your-matrix-room:example.com"
 ```
 
+### Deployments
+
+The [deployment map](https://matrix.org/ecosystem/deployments/) reads `/content/ecosystem/deployments/deployments.toml`.
+
+Only deployments with a `status` are shown. Every new deployment needs a public source.
+
+```toml
+[[deployments]]
+name = "Example Messenger"
+# Two letter code of a [countries.XX] table in the same file. Add the table if
+# it is missing. Leave out for intergovernmental organisations and set lat/lon.
+country = "DE"
+# government, defence, healthcare, education, academic or international
+category = "government"
+# Active, Pilot or Planned
+status = "Active"
+# Optional
+description = "One sentence about the deployment."
+source = "https://example.org/announcement"
+servers = ["matrix.example.org"]
+# Optional, a file next to this one
+logo = "example.png"
+# Optional, only needed for a more precise position than the country
+lat = 52.52
+lon = 13.40
+```
+
+Every logo needs a `<file>.license` file next to it and the matching licence text in `/LICENSES/`, as for member logos.
+
 ### Integrations
 
 Matrix integrations are listed in [`/content/ecosystem/integrations/integrations.toml`](https://github.com/matrix-org/matrix.org/blob/main/content/ecosystem/integrations/integrations.toml). A Matrix Integration can be for example a utility TUI but also Matrix Bots. Please see the description on the website itself to get a better feeling on the definition of Matrix Integrations.
