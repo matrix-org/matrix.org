@@ -1,0 +1,64 @@
+/* ---- mxflow: Matrix message flow diagram ---- */
+.mxflow {
+  --mxf-ink: #1b1b1f;
+  --mxf-muted: #6b6b76;
+  --mxf-link: #ccc;
+  --mxf-ring: #555;
+  --mxf-button: #000;
+  display: block; /* matrix.org styles figure as a centred flex column, which shrink-wraps the caption bar */
+  box-sizing: border-box;
+  max-width: 760px;
+  margin: 1.5em 0;
+  padding: 14px 16px 6px;
+  background: #fff;
+  color: var(--mxf-ink);
+  color-scheme: light;
+  border: 1px solid #e4e4e8;
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.mxflow-bar {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-height: 5.6em; /* room for three lines of caption, so the diagram does not jump */
+}
+.mxflow-legend { margin: 0; flex: 1; min-width: 0; }
+.mxflow-count {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 12px;
+  color: var(--mxf-muted);
+}
+.mxflow-nav { display: flex; gap: 4px; flex: none; }
+.mxflow-nav button {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--mxf-button);
+  color: #fff;
+  cursor: pointer;
+  touch-action: manipulation; /* a quick second tap is another step, not a double-tap zoom */
+}
+.mxflow-nav button:hover { background: #3a3a3a; }
+.mxflow-nav button:focus-visible { outline: 2px solid #0a7d5a; outline-offset: 2px; }
+.mxflow-stage { display: block; width: 100%; height: auto; }
+.mxflow-link { stroke: var(--mxf-link); stroke-width: 3; }
+.mxflow-direct { fill: none; stroke: #999; stroke-dasharray: 7 6; }
+.mxflow-edge { stroke: #000; stroke-opacity: 0.22; stroke-width: 2.5; }
+.mxflow-label { font-size: 13px; }
+.mxflow-msg { fill: #fff; stroke-width: 3; }
+.mxflow-ring { fill: none; stroke: var(--mxf-ring); stroke-width: 2.5; }
+.mxflow-ring-env { fill: none; stroke: #8a5fd0; stroke-width: 2; }
+.mxflow-ring-sph { fill: none; stroke: #b8763a; stroke-width: 1.3; }
+.mxflow-decoy { fill: #e09a1a; }
+.mxflow-return { fill: none; stroke-width: 2; stroke-dasharray: 4 5; }
+.mxflow-pki { stroke: #999; stroke-width: 1; stroke-dasharray: 3 4; }
+.mxflow-note { font-size: 12px; fill: #6b6b76; }
+.mxflow-num { font: 700 10px/1 system-ui, sans-serif; text-anchor: middle; fill: #222; }
