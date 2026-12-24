@@ -67,5 +67,5 @@ skip_anchor_prefixes = [
 # governing_board_elections: "🗳️ We are holding our Governing Board elections. Find 
 # all the information [on the elections page](https:/matrix.org/foundation/governing-board-elections/<year>/)."
 banner = """
-📺 Missed a talk at The Matrix Conference? [Watch the recordings now →](https://conference.matrix.org/watch/)
+🗓️ Meet Matrix at [FOSDEM](https://matrix.org/blog/2026/12/matrix-at-fosdem-2027/) and join the [Matrix Community Hackathon](https://matrix.org/blog/2026/12/matrix-at-fosdem-2027/#friday-29th-january-community-hackathon-and-lounge) in the FOSDEM fringe!
 """
