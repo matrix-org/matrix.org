@@ -1,0 +1,15 @@
+{# A card that links to the membership page, with every member logo. #}
+{% macro member_overview() %}
+{% set members = load_data(path="content/foundation/members/members.toml") %}
+{% set all = members.platinum | concat(with=members.gold) | concat(with=members.silver) | concat(with=members.ecosystem) | concat(with=members.associate) %}
+<a class="project-card member-overview" href="/membership">
+    <h3>Become a member</h3>
+    <p>Members fund the spec, the matrix.org homeserver and the bridges we host.</p>
+    <ul aria-label="Members">
+        {%- for member in all %}
+        <li><img src="/foundation/members/{{ member.logo }}" alt="{{ member.name }}"></li>
+        {%- endfor %}
+    </ul>
+    <span class="open-project">Open</span>
+</a>
+{% endmacro %}

@@ -1,0 +1,27 @@
+// Overview of every member logo, see macros/members.html.
+.member-overview {
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem 2rem;
+        margin: 0.5rem 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        display: flex;
+        align-items: center;
+        height: 2.5rem;
+    }
+
+    // Fixed height: SVGs without a size would collapse to zero width otherwise.
+    img {
+        width: auto;
+        height: 100%;
+        max-width: 7rem;
+        object-fit: contain;
+    }
+}
