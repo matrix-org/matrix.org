@@ -119,7 +119,9 @@ And last but not least, here's me & Amandine squeezing in a slightly exhausted C
 Now, we could go and dig into 2026 in lots more detail - but given we have [The Matrix
 Conference](https://conference.matrix.org) these days to deep dive into the past year’s progress,
 we thought we’d do something a little different for the rest of this year’s blog post, and talk
-about the Ghost of Christmas Yet To Come... 🎄👻🎄  Ideally this would be a series of about 10 blog posts, but I don’t have time for that, so here goes…
+about the Ghost of Christmas Yet To Come... 🎄👻🎄
+
+What follows is the follow-up to my [Next Gen Matrix talk](https://engineering.element.io/posts/metadata-mls-and-p2p-in-matrix) from The Matrix Conference. Ideally this would be a series of about 10 blog posts, but I don’t have time for that, so here goes…
 
 ### The Metadata Problem
 
@@ -437,8 +439,8 @@ So, while Tachyon is not trying to compete with Neutrino and the P2P Matrix init
 So, with that in mind, here are some Tachyon test builds running on [matrix-rust-sdk-tachyon](https://github.com/element-hq/matrix-rust-sdk-tachyon):
 
 * [Element Tachyon iOS on Testflight](https://testflight.apple.com/join/ExUTSxb1) ([source](https://github.com/element-hq/element-x-ios/tree/matthew/tachyon))  
-* Element Tachyon Android ([source](https://github.com/element-hq/element-x-android/tree/matthew/tachyon))  
-* Aurora (barebones web-client running on matrix-rust-sdk; [source](https://github.com/element-hq/aurora/tree/matthew/tachyon); <https://aurora-tachyon.netlify.app>)
+* [Element Tachyon Android APK](https://drive.google.com/file/d/1L4d33XaSMUb6gRLwwkqOMtdqGC5oT1nK/view?usp=drive_link) ([source](https://github.com/element-hq/element-x-android/tree/matthew/tachyon))  
+* [Aurora Tachyon](https://aurora-tachyon.netlify.app) (barebones web-client running on matrix-rust-sdk; [source](https://github.com/element-hq/aurora/tree/matthew/tachyon))
 
 **These are highly highly experimental, unstable, insecure, unmaintained and strictly for demo purposes only \- once again, do NOT use your real account with these.**
 
