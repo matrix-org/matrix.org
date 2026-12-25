@@ -102,7 +102,7 @@ be made on [how to build a digitally sovereign
 world](https://media.ccc.de/v/matrix-conference-2026-105092-sustainable-digital-sovereignty).  The key point is that the Foundation ensures Matrix remains vendor-neutral, a prerequisite to digital sovereignty - and the Foundation gives all organisations a venue to collaborate, either around the spec, or to meet in person, share progress, and work on what's next.  Without the Foundation, we risk divergence and incompatibility down the line, undermining interoperable digital sovereignty for everyone.
 
 Meanwhile more and more organisations are building and selling Matrix, making for exciting [This
-Week In Matrix weekly updates](https://matrix.org/category/this-week-in-matrix/), and the Governing
+Week In Matrix weekly updates](/category/this-week-in-matrix/), and the Governing
 Board continues to contribute via the support of a growing number of [Working
 Groups](@/foundation/working-groups/index.md).
 
@@ -125,7 +125,7 @@ What follows is the follow-up to my [Next Gen Matrix talk](https://engineering.e
 
 ### The Metadata Problem
 
-When we first announced E2EE for Matrix back in 2015, [a lot of my talk](https://matrix.org/~matthew/2015-06-26%20Matrix%20Jardin%20Entropique.pdf) was actually about metadata. I guess we anticipated that the main criticism of Matrix’s E2EE might be that while it encrypts the data, it doesn’t help solve metadata privacy \- and so we made the talk about that.  Fast forward 11 years, and in my free time over the course of 2026 I’ve been experimenting with solving this at last. You might think of this as extreme commitment to the bit, extreme stubbornness, or patiently executing an elaborate multidecade masterplan; take your pick. Anyway, buckle up for the ride…
+When we first announced E2EE for Matrix back in 2015, [a lot of my talk](/~matthew/2015-06-26%20Matrix%20Jardin%20Entropique.pdf) was actually about metadata. I guess we anticipated that the main criticism of Matrix’s E2EE might be that while it encrypts the data, it doesn’t help solve metadata privacy \- and so we made the talk about that.  Fast forward 11 years, and in my free time over the course of 2026 I’ve been experimenting with solving this at last. You might think of this as extreme commitment to the bit, extreme stubbornness, or patiently executing an elaborate multidecade masterplan; take your pick. Anyway, buckle up for the ride…
 
 <blockquote>
 To be clear: this work has been done firmly wearing my Matrix project lead hat - in the past all of the work here would be published on github.com/matrix-org, much as the original E2EE experiments were.  But given we want to avoid matrix-org becoming a dumping ground for experiments, I've published on github.com/element-hq for want of a better home.
