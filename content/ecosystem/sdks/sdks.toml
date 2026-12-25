@@ -665,6 +665,18 @@ An easy to use Matrix library inspired by discord.py.
 """
 
 [[sdks]]
+name = "matrix-oauth-login"
+maintainer = "Dylan Merigaud"
+maturity = "Beta"
+language = "Python"
+licence = "MIT"
+repository = "https://github.com/DylanMerigaud/python-matrix-oauth-login"
+purpose = ["client", "bot"]
+description = """
+OAuth 2.0 login for Matrix in Python: device code and browser (PKCE) login, token refresh and storage, adapters for matrix-nio and mautrix.
+"""
+
+[[sdks]]
 name = "matrix.py"
 maintainer = "Code Society Lab, Simon Roy (PenguinBoi12)"
 maturity = "Beta"
