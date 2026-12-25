@@ -96,7 +96,7 @@ Conference).
 
 However funding the team to allow the Foundation to play its role is still a sore point: despite the
 growing adoption within the public sector, beyond the French Interministerial Directorate for
-Digital Affairs (DINUM), none of the government organisations using it for its independence actually help the
+Digital Affairs (DINUM) and Gematik (the German healthcare interoperability agency), none of the government organisations using it for its independence actually help the
 Foundation remain independent by supporting it as a member, so there is still a lot of education to
 be made on [how to build a digitally sovereign
 world](https://media.ccc.de/v/matrix-conference-2026-105092-sustainable-digital-sovereignty).  The key point is that the Foundation ensures Matrix remains vendor-neutral, a prerequisite to digital sovereignty - and the Foundation gives all organisations a venue to collaborate, either around the spec, or to meet in person, share progress, and work on what's next.  Without the Foundation, we risk divergence and incompatibility down the line, undermining interoperable digital sovereignty for everyone.
