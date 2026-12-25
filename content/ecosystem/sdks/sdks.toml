@@ -675,3 +675,15 @@ purpose = ["bot"]
 description = """
 A simple, developer-friendly library to create powerful Matrix bots.
 """
+
+[[sdks]]
+name = "Neurone"
+maintainer = "Cinny team"
+maturity = "Beta"
+language = "TypeScript"
+licence = "Apache-2.0"
+repository = "https://github.com/cinnyapp/neurone"
+purpose = ["client, bot"]
+description = """
+A Matrix client-server SDK focusing on simplicity, performance, composable architecture and independent spec-based development.
+"""
