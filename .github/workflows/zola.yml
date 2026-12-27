@@ -27,6 +27,9 @@ jobs:
           curl -L "https://github.com/getzola/zola/releases/download/${version}/${archive}" -o "$archive"
           tar xf "$archive"
 
+      - name: Generate region maps
+        run: python3 contrib/generate_region_maps.py
+
       - name: Build
         run: |
           ./zola build

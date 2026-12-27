@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+# The front page needs these before zola runs. Needs Python 3.11 or newer.
+python3 contrib/generate_region_maps.py || exit 1
+
 if [ "$CF_PAGES_BRANCH" == "main" ]; then
   # build production using base_url from the site config.toml
   zola build

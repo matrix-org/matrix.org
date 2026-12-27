@@ -1,0 +1,138 @@
+{% extends "page.html" %}
+{% import "macros/breadcrumb.html" as breadcrumb %}
+{% block head_extra %}
+<meta name="description" content="{{ page.extra.summary }}">
+<link rel="stylesheet" href="{{ get_url(path="/js/maplibre-gl.css", cachebust=true) }}">
+<script defer src="{{ get_url(path="/js/maplibre-gl.js", cachebust=true) }}"></script>
+<script type="module" src="{{ get_url(path="/js/deployments.js", cachebust=true) }}"></script>
+<noscript>
+    <style>.deployments-stage { display: none; }</style>
+</noscript>
+{% endblock head_extra %}
+{% block content %}
+{# Either file may be missing, the map then shows what there is. #}
+{% set manual = load_data(path="content/ecosystem/deployments/deployments.toml", required=false) %}
+{% set academic = load_data(path="content/ecosystem/deployments/academic.toml", required=false) %}
+{% set manual_entries = manual.deployments | default(value=[]) %}
+{% set academic_entries = academic.deployments | default(value=[]) %}
+{% set entries = manual_entries | concat(with=academic_entries) %}
+{% set categories = ["government", "defence", "healthcare", "education", "academic", "international"] %}
+{% set statuses = ["active", "pilot", "planned"] %}
+<div class="page-header">
+    {{ breadcrumb::breadcrumb(l1_label="Ecosystem", l1_path="/ecosystem/", l2_label="Deployments") }}
+    <div class="hero-block">
+        <h1>{{ page.title }}</h1>
+        <p>{{ page.extra.summary }}</p>
+    </div>
+</div>
+<div class="content deployments">
+    <div class="deployments-stage">
+        <form id="deployment-filters" class="filters">
+            {# The status toggles double as the legend of the marker rings. #}
+            <fieldset>
+                <legend class="visually-hidden">Status</legend>
+                {% for status in statuses %}
+                <label>
+                    <input type="checkbox" name="status" value="{{ status }}" checked>
+                    <span class="status-mark {{ status }}"></span>
+                    {{ status | capitalize }}
+                </label>
+                {% endfor %}
+            </fieldset>
+            <details class="filter-wrap">
+                <summary class="filter">
+                    Category
+                    <span class="divider"></span>
+                    <img src="/assets/down-arrow.svg" alt="">
+                </summary>
+                <div class="filter-menu display">
+                    <p>The deployment is in any of the categories checked.</p>
+                    {% for category in categories %}
+                    <div class="filter-option">
+                        <input id="category-{{ category }}" type="checkbox" name="category" value="{{ category }}" checked>
+                        <label for="category-{{ category }}">{{ category | capitalize }}</label>
+                    </div>
+                    {% endfor %}
+                    <div class="reset-links">Select <button type="button" data-select="all" aria-label="Select all categories">all</button> - <button type="button" data-select="none" aria-label="Select none of the categories">none</button></div>
+                </div>
+            </details>
+            <div class="filter-wrap">
+                <button type="button" class="filter" id="deployment-list">Show as list</button>
+            </div>
+            {# Tells screen readers what a filter change did. #}
+            <output class="visually-hidden" id="deployment-count"></output>
+        </form>
+
+        <div id="deployments-map"></div>
+
+        <div class="deployments-empty" hidden>
+            <p>No deployments match these filters.</p>
+            <button type="button" class="deployment-reset">Reset filters</button>
+        </div>
+
+        <aside id="deployment-panel" aria-label="Deployment details" hidden>
+            <div class="deployment-panel-bar">
+                <button type="button" class="deployment-back" hidden><span aria-hidden="true">&larr;</span> Back to list</button>
+                <button type="button" class="deployment-close" aria-label="Close">&times;</button>
+            </div>
+            <ul></ul>
+        </aside>
+    </div>
+
+    <p class="deployments-fallback" role="alert" hidden>The map could not be loaded.</p>
+    <noscript><p>The map needs JavaScript.</p></noscript>
+
+    <p class="ecosystem-detail-report">Something wrong? <a href="https://github.com/matrix-org/matrix.org/issues/new?template=update-ecosystem-info.yaml">Report the issue here</a>.</p>
+
+    {# Not rendered: the script reads these and copies them into the panel. #}
+    <template id="deployment-data">
+        {% for entry in entries %}
+        {# Only deployments with a stated status are shown. #}
+        {% if not entry.status %}{% continue %}{% endif %}
+        {% if entry.country %}
+        {% set country = manual.countries[entry.country] %}
+        {% endif %}
+        {% set status = entry.status | lower %}
+        {# A typo would otherwise hide the entry without notice. #}
+        {% if status not in statuses %}{{ throw(message="Unknown status '" ~ entry.status ~ "' for " ~ entry.name) }}{% endif %}
+        {% if entry.category not in categories %}{{ throw(message="Unknown category '" ~ entry.category ~ "' for " ~ entry.name) }}{% endif %}
+        <li class="deployment"
+            data-category="{{ entry.category }}" data-status="{{ status }}"
+            {% if entry.lat is undefined %}data-country-position{% endif %}
+            data-lat="{% if entry.lat is defined %}{{ entry.lat }}{% else %}{{ country.lat }}{% endif %}"
+            data-lon="{% if entry.lon is defined %}{{ entry.lon }}{% else %}{{ country.lon }}{% endif %}">
+            {# In a list this opens the entry, the script turns it into a heading otherwise. #}
+            <button type="button" class="deployment-summary">
+                {% if entry.logo %}
+                {# Logos starting with a slash are shared with another page. #}
+                <img src="{% if entry.logo is starting_with("/") %}{{ entry.logo }}{% else %}{{ page.path }}{{ entry.logo }}{% endif %}" alt="">
+                {% else %}
+                <span class="deployment-initial" aria-hidden="true">{{ entry.name | truncate(length=1, end="") }}</span>
+                {% endif %}
+                <span class="deployment-title">
+                    <strong>{{ entry.name }}</strong>
+                    <span class="deployment-place">{% if entry.country %}{{ country.name }}{% elif entry.category == "academic" %}Academic institution{% else %}Intergovernmental{% endif %}</span>
+                </span>
+                <span class="status-mark {{ status }}"><span class="visually-hidden">{{ entry.status }}</span></span>
+            </button>
+            <div class="deployment-body">
+                {% if entry.description %}<p>{{ entry.description }}</p>{% endif %}
+                {% if entry.servers %}<p class="deployment-servers">{{ entry.servers | join(sep=", ") }}</p>{% endif %}
+                <div class="pill-row">
+                    <span class="maturity {{ status }}">{{ entry.status }}</span>
+                    <span class="pill category-{{ entry.category }}">{{ entry.category | capitalize }}</span>
+                </div>
+                {% if entry.source %}
+                <div class="deployment-links">
+                    <a href="{{ entry.source }}">
+                        {{ load_data(path="/assets/home.svg") | safe }}
+                        Source<span class="visually-hidden"> for {{ entry.name }}</span>
+                    </a>
+                </div>
+                {% endif %}
+            </div>
+        </li>
+        {% endfor %}
+    </template>
+</div>
+{% endblock content %}

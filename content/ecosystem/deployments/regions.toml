@@ -1,0 +1,62 @@
+# The map frames of the front page teaser. After a change, run
+# contrib/generate_region_maps.py to redraw the outlines.
+#
+# scale shrinks the longitude to keep shapes natural, roughly the cosine of the
+# middle latitude. A region is shown once it has a deployment, which counts for
+# the first frame containing it. For more than six regions, extend the animation
+# loops in sass/_index.scss.
+
+[[regions]]
+id = "europe"
+name = "Europe"
+west = -25
+east = 52
+south = 35
+north = 71
+scale = 0.6
+
+[[regions]]
+id = "north-america"
+name = "North America"
+west = -165
+east = -50
+south = 12
+north = 72
+scale = 0.62
+
+[[regions]]
+id = "south-america"
+name = "South America"
+west = -100
+east = -20
+south = -57
+north = 14
+scale = 0.9
+
+# Starts east of the Levant. Parts of Somalia still count as Asia.
+[[regions]]
+id = "asia"
+name = "Asia"
+west = 43
+east = 150
+south = -10
+north = 75
+scale = 0.8
+
+[[regions]]
+id = "oceania"
+name = "Australia and Oceania"
+west = 100
+east = 180
+south = -50
+north = 5
+scale = 0.9
+
+[[regions]]
+id = "africa"
+name = "Africa"
+west = -25
+east = 55
+south = -37
+north = 38
+scale = 0.95

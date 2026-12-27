@@ -1,3 +1,9 @@
+@use "sass:math";
+
+// How long each region of the deployment teaser stays, including its fade in.
+$teaser-slot: 9s;
+$teaser-fade: 0.8s;
+
 #frontpage {
 
     h2 {
@@ -471,6 +477,122 @@
             font-weight: 600;
             margin-top: auto;
             text-decoration: none;
+        }
+    }
+
+    #deployments-teaser {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 48px;
+        padding: 80px 2rem;
+        background-color: #fafafa;
+        color: #000;
+
+        .deployments-teaser__text {
+            flex: 1 1 18rem;
+            max-width: 26rem;
+
+            h2 {
+                font-size: 2.5rem;
+
+                @media (max-width: 767px) {
+                    font-size: 2.125rem;
+                }
+            }
+        }
+
+        .deployments-teaser__ctas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .deployments-teaser__maps {
+            display: grid;
+            flex: 1 1 20rem;
+            max-width: 32rem;
+            justify-items: center;
+
+            figure {
+                grid-area: 1 / 1;
+                width: 100%;
+                margin: 0;
+                // Not the bordered figures of articles.
+                padding: 0;
+                border: 0;
+            }
+
+            svg {
+                display: block;
+                width: 100%;
+                height: auto;
+                // One size for all regions, so switching does not move the page.
+                aspect-ratio: 7 / 6;
+            }
+
+            figcaption {
+                font-weight: 600;
+            }
+
+            // Takes turns between the regions, one rule set for each possible count.
+            @for $count from 2 through 6 {
+                &.regions-#{$count} figure {
+                    opacity: 0;
+                    animation: deployments-teaser-#{$count} #{$count * $teaser-slot} ease-in-out infinite;
+
+                    // Starting one fade early shows the first region right away.
+                    @for $index from 1 through $count {
+                        &:nth-of-type(#{$index}) {
+                            animation-delay: ($index - 1) * $teaser-slot - $teaser-fade;
+                        }
+                    }
+                }
+            }
+
+            &:hover figure {
+                animation-play-state: paused;
+            }
+
+            // Without motion all regions are shown next to each other.
+            @media (prefers-reduced-motion: reduce) {
+                &[class] {
+                    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+
+                    figure {
+                        grid-area: auto;
+                        opacity: 1;
+                        animation: none;
+                    }
+                }
+            }
+        }
+
+        .deployments-teaser__dot {
+            fill: #000;
+            // The white edge keeps neighbouring dots apart.
+            stroke: #fff;
+        }
+    }
+
+    // Each region fades in and out within its share of the loop, so two maps
+    // never show on top of each other.
+    @for $count from 2 through 6 {
+        $share: math.div(100%, $count);
+        $fade: $share * math.div($teaser-fade, $teaser-slot);
+
+        @keyframes deployments-teaser-#{$count} {
+            0%,
+            #{$share},
+            100% {
+                opacity: 0;
+            }
+
+            #{$fade},
+            #{$share - $fade} {
+                opacity: 1;
+            }
         }
     }
 

@@ -101,6 +101,94 @@
         <a href="/blog/" class="call-to-action inverted">View All Posts</a>
     </div>
 
+    {% set manual = load_data(path="content/ecosystem/deployments/deployments.toml", required=false) %}
+    {% set academic = load_data(path="content/ecosystem/deployments/academic.toml", required=false) %}
+    {% set manual_entries = manual.deployments | default(value=[]) %}
+    {% set academic_entries = academic.deployments | default(value=[]) %}
+    {% set deployments = manual_entries | concat(with=academic_entries) | filter(attribute="status") %}
+    {# No teaser for an empty map. #}
+    {% if deployments %}
+    {% set region_data = load_data(path="content/ecosystem/deployments/regions.toml") %}
+    {% set regions = region_data.regions %}
+    {# A deployment counts for the first region whose frame contains it. #}
+    {% set_global present = [] %}
+    {%- for entry in deployments %}
+    {%- if entry.lat is defined %}
+    {%- set position = entry %}
+    {%- else %}
+    {%- set position = manual.countries[entry.country] %}
+    {%- endif %}
+    {%- set_global found = false %}
+    {%- for region in regions %}
+    {%- if not found and position.lon >= region.west and position.lon <= region.east and position.lat >= region.south and position.lat <= region.north %}
+    {%- set_global found = true %}
+    {%- set_global present = present | concat(with=region.id) %}
+    {%- endif %}
+    {%- endfor %}
+    {%- endfor %}
+    {% set_global shown = [] %}
+    {% for region in regions %}
+    {% if region.id in present %}
+    {% set_global shown = shown | concat(with=region) %}
+    {% endif %}
+    {% endfor %}
+    <div id="deployments-teaser" class="section">
+        <div class="deployments-teaser__text">
+            <h2>Matrix around the world</h2>
+            <p>Governments, public bodies and academic institutions run on Matrix. We know of {{ deployments | length }} deployments.</p>
+            <div class="deployments-teaser__ctas">
+                <a href="/ecosystem/deployments/" class="call-to-action">Explore the map</a>
+                <a href="/try-matrix/" class="call-to-action secondary">Is yours next?</a>
+            </div>
+        </div>
+        <div class="deployments-teaser__maps regions-{{ shown | length }}">
+            {% for region in shown %}
+            {# Drawn at build time, in the coordinates of contrib/generate_region_maps.py. #}
+            {% set x = region.west * region.scale %}
+            {% set y = region.north * -1 %}
+            {% set width = (region.east - region.west) * region.scale %}
+            {% set height = region.north - region.south %}
+            <figure>
+                <svg viewBox="{{ x }} {{ y }} {{ width }} {{ height }}" aria-hidden="true">
+                    {# A soft, oval edge where the outline is cut off. #}
+                    <filter id="teaser-blur-{{ region.id }}" x="-30%" y="-30%" width="160%" height="160%">
+                        <feGaussianBlur stdDeviation="{{ height * 0.05 }}" />
+                    </filter>
+                    <mask id="teaser-fade-{{ region.id }}">
+                        <g fill="#fff" filter="url(#teaser-blur-{{ region.id }})">
+                            <ellipse cx="{{ x + width * 0.5 }}" cy="{{ y + height * 0.5 }}" rx="{{ width * 0.42 }}" ry="{{ height * 0.42 }}" />
+                            {# The land around a deployment never fades away. #}
+                            {%- for entry in deployments %}
+                            {%- if entry.lat is defined %}
+                            {%- set position = entry %}
+                            {%- else %}
+                            {%- set position = manual.countries[entry.country] %}
+                            {%- endif %}
+                            {%- if position.lon >= region.west and position.lon <= region.east and position.lat >= region.south and position.lat <= region.north %}
+                            <circle cx="{{ position.lon * region.scale }}" cy="{{ position.lat * -1 }}" r="{{ height * 0.07 }}" />
+                            {%- endif %}
+                            {%- endfor %}
+                        </g>
+                    </mask>
+                    <image href="{{ get_url(path="/assets/frontpage/map-" ~ region.id ~ ".svg") }}" x="{{ x }}" y="{{ y }}" width="{{ width }}" height="{{ height }}" mask="url(#teaser-fade-{{ region.id }})" />
+                    {%- for entry in deployments %}
+                    {%- if entry.lat is defined %}
+                    {%- set position = entry %}
+                    {%- else %}
+                    {%- set position = manual.countries[entry.country] %}
+                    {%- endif %}
+                    {%- if position.lon >= region.west and position.lon <= region.east and position.lat >= region.south and position.lat <= region.north %}
+                    <circle class="deployments-teaser__dot" cx="{{ position.lon * region.scale }}" cy="{{ position.lat * -1 }}" r="{{ height * 0.01 }}" stroke-width="{{ height * 0.003 }}" />
+                    {%- endif %}
+                    {%- endfor %}
+                </svg>
+                <figcaption>{{ region.name }}</figcaption>
+            </figure>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
     <div id="platinum-sponsor" class="section">
         <h2>Platinum member</h2>
         <div class="row">
