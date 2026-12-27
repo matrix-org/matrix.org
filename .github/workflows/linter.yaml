@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: rvben/rumdl@237760b9734bb27a55594226f9a5aa91eeb33d90 # v0.4.2
+      - uses: rvben/rumdl@205caedb219a954402c061503bf9402bf0d90d8b # v0.4.3
         with:
           version: "0.1.2"
           config: .rumdl.toml
