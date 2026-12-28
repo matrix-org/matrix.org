@@ -1,8 +1,47 @@
 {% extends "skel.html" %}
-{% block html_title %}Matrix.org - Not Found{% endblock html_title %}
+{% import "macros/members.html" as members %}
+{% block html_title %}Matrix.org - Page not found{% endblock html_title %}
 {% block content %}
-<div class="content">
-    <h1>Not Found</h1>
-    <p>This page doesn't exist.</p>
+<section class="not-found">
+    <div class="not-found__inner">
+        <h1>Page not found</h1>
+        <p>We could not find a page at this address. It may have been moved or removed, or the link may have a typo.</p>
+        {# Decoration, the text above says the same. #}
+        <pre class="not-found__code" aria-hidden="true"><code>{
+  <span class="key">"errcode"</span>: <span class="value">"M_NOT_FOUND"</span>,
+  <span class="key">"error"</span>: <span class="value">"Nothing here. Try another page?"</span>
+}</code></pre>
+        <div class="cta-row">
+            <a class="call-to-action inverted" href="/">Back to the homepage</a>
+            <a class="call-to-action inverted secondary" href="/docs/">Browse the docs</a>
+        </div>
+    </div>
+</section>
+<div class="not-found-more">
+    <h2>Or start from here</h2>
+    <div class="projects-card-deck">
+        <a class="project-card" href="/try-matrix/">
+            <h3>Try Matrix</h3>
+            <p>Pick an app and join the network.</p>
+            <span class="open-project">Open</span>
+        </a>
+        <a class="project-card" href="/ecosystem/">
+            <h3>Ecosystem</h3>
+            <p>Clients, servers, bridges and more.</p>
+            <span class="open-project">Open</span>
+        </a>
+        <a class="project-card" href="/blog/">
+            <h3>Blog</h3>
+            <p>News and This Week in Matrix.</p>
+            <span class="open-project">Open</span>
+        </a>
+        <a class="project-card" href="/docs/">
+            <h3>Documentation</h3>
+            <p>Guides for users and developers.</p>
+            <span class="open-project">Open</span>
+        </a>
+        {{ members::member_overview() }}
+    </div>
+    <p>Followed a link from matrix.org? <a href="https://github.com/matrix-org/matrix.org/issues/new/choose">Let us know</a> and we will fix it.</p>
 </div>
 {% endblock content %}

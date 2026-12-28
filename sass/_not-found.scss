@@ -1,0 +1,89 @@
+// The 404 page.
+
+.not-found {
+    display: flex;
+    justify-content: center;
+    padding: 4rem 1.5rem;
+    // The homepage hero lines.
+    background: #000 url(/assets/frontpage/hero_dancing_lines.svg) center / cover no-repeat;
+    color: #fff;
+}
+
+.not-found__inner {
+    width: 100%;
+    max-width: 40rem;
+
+    h1 {
+        margin: 0 0 1rem;
+        font-size: 3.5rem;
+        line-height: 1.1;
+    }
+
+    p {
+        font-size: 1.2rem;
+    }
+
+    .cta-row {
+        justify-content: flex-start;
+        margin-top: 2rem;
+    }
+}
+
+.not-found__code {
+    margin: 2rem 0 0;
+    padding: 1.25rem 1.5rem;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 0, 0.7);
+    font-size: 1rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+
+    .key {
+        color: var(--borders-color);
+    }
+
+    .value {
+        color: var(--color-link);
+    }
+}
+
+// Same section rhythm as the Try Matrix page.
+.not-found-more {
+    padding: 5rem 5.625rem;
+    background-color: #fafafa;
+    text-align: center;
+
+    @media (max-width: 767px) {
+        padding: 2rem 1rem;
+    }
+
+    h2 {
+        margin-top: 0;
+        font-size: clamp(1.7rem, 5vw, 2.2rem);
+    }
+
+    .projects-card-deck {
+        grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+        max-width: 60rem;
+        margin-block: 2rem;
+    }
+
+    .project-card {
+        background-color: #fff;
+        color: var(--color-text);
+
+        h3 {
+            color: #000;
+        }
+    }
+
+    .member-overview {
+        grid-column: 1 / -1;
+    }
+
+    > p {
+        margin: 0;
+        color: var(--color-text-light);
+    }
+}
