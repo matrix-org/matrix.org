@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2025, 2026 The Matrix.org Foundation
+#
+# SPDX-License-Identifier: Apache-2.0
+
 name: Linters
 on:
   push:
@@ -13,13 +17,11 @@ jobs:
     name: Spell Check with Typos
     runs-on: ubuntu-latest
     steps:
-    - name: Checkout Actions Repository
-      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      with:
-        persist-credentials: false
-
-    - name: Check spelling
-      uses: crate-ci/typos@530a344fe896d73d3051f14d9985d10463c95fba # v1.53.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check spelling
+        uses: crate-ci/typos@530a344fe896d73d3051f14d9985d10463c95fba # v1.53.0
 
   rumdl-check:
     name: Lint Markdown with rumdl
@@ -33,3 +35,35 @@ jobs:
           version: "0.1.2"
           config: .rumdl.toml
           report-type: annotations
+
+  reuse-lint:
+    name: Lint licenses of any changed files with the REUSE tool
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read # https://docs.github.com/en/rest/pulls/pulls#get-a-pull-request
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install reuse tool
+        run: |
+          sudo apt-get install -y reuse
+      - name: Run reuse lint on all changed files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.number }}
+        run: |
+          c=0
+          while read -r diff_file; do
+            if [ ! -f "$diff_file" ]; then echo "::debug::Skipping deleted file $diff_file"; continue; fi
+            echo "::debug::linting file $diff_file"
+            set +e
+            reuse lint-file "$diff_file"
+            c=$((c+$?))
+            set -e
+            echo "::debug::linted file $diff_file"
+          done < <(gh pr -R ${{ github.repository }} diff $PR_NUMBER --name-only)
+          echo "::debug::sum of exit codes: $c"
+          test $c -gt 0 && echo "::error::Please make sure a license is declared for each file touched in this PR. See LICENSE.md" && exit 1
+          exit 0
