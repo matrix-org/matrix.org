@@ -66,7 +66,7 @@ planning for armageddon scenarios if public key encryption were to fail entirely
 below!)
 
 This year has also involved a lot of work on
-[Project Hydra](https://matrix.org/blog/2025/08/project-hydra-improving-state-res/) -
+[Project Hydra](@/blog/2025/08/2025-08-14-project-hydra-improving-state-res.md) -
 the initiative to improve Matrix's core federation protocol.  We've made good progress on Phase 2:
 implementing State DAGs ([MSC4242](https://github.com/matrix-org/matrix-spec-proposals/pull/4354))
 to ensure that state is maximally consistent between servers - and doing initial implementations of
@@ -86,7 +86,7 @@ From an ecosystem perspective, the current geopolitical situation has really unl
 of Matrix which today is the backbone of public sector's communication across Europe and the poster
 child of the success stories for European digital sovereignty. Sweden's eSam collaboration working
 group was the latest organisation [recommending Matrix for all communication across the Swedish
-government](https://matrix.org/blog/2026/12/swedens-esam-recommends-matrix/) a few weeks ago. We've
+government](@/blog/2026/12/2026-12-10-swedens-esam-recommends-matrix.md) a few weeks ago. We've
 also reached the turning point where the network effect is kicking in: after several years of
 deploying their own networks, public sector organisations are now starting to leverage Matrix as an
 open standard to interoperate with one another (see [the interoperability
@@ -102,9 +102,9 @@ be made on [how to build a digitally sovereign
 world](https://media.ccc.de/v/matrix-conference-2026-105092-sustainable-digital-sovereignty).  The key point is that the Foundation ensures Matrix remains vendor-neutral, a prerequisite to digital sovereignty - and the Foundation gives all organisations a venue to collaborate, either around the spec, or to meet in person, share progress, and work on what's next.  Without the Foundation, we risk divergence and incompatibility down the line, undermining interoperable digital sovereignty for everyone.
 
 Meanwhile more and more organisations are building and selling Matrix, making for exciting [This
-Week In Matrix weekly updates](https://matrix.org/category/this-week-in-matrix/), and the Governing
+Week In Matrix weekly updates](/category/this-week-in-matrix/), and the Governing
 Board continues to contribute via the support of a growing number of [Working
-Groups](https://matrix.org/foundation/working-groups/).
+Groups](@/foundation/working-groups/index.md).
 
 Here's the full Foundation and Governing Board update from The Matrix Conference:
 
@@ -125,13 +125,13 @@ What follows is the follow-up to my [Next Gen Matrix talk](https://engineering.e
 
 ### The Metadata Problem
 
-When we first announced E2EE for Matrix back in 2015, [a lot of my talk](https://matrix.org/~matthew/2015-06-26%20Matrix%20Jardin%20Entropique.pdf) was actually about metadata. I guess we anticipated that the main criticism of Matrix’s E2EE might be that while it encrypts the data, it doesn’t help solve metadata privacy \- and so we made the talk about that.  Fast forward 11 years, and in my free time over the course of 2026 I’ve been experimenting with solving this at last. You might think of this as extreme commitment to the bit, extreme stubbornness, or patiently executing an elaborate multidecade masterplan; take your pick. Anyway, buckle up for the ride…
+When we first announced E2EE for Matrix back in 2015, [a lot of my talk](/~matthew/2015-06-26%20Matrix%20Jardin%20Entropique.pdf) was actually about metadata. I guess we anticipated that the main criticism of Matrix’s E2EE might be that while it encrypts the data, it doesn’t help solve metadata privacy \- and so we made the talk about that.  Fast forward 11 years, and in my free time over the course of 2026 I’ve been experimenting with solving this at last. You might think of this as extreme commitment to the bit, extreme stubbornness, or patiently executing an elaborate multidecade masterplan; take your pick. Anyway, buckle up for the ride…
 
 <blockquote>
 To be clear: this work has been done firmly wearing my Matrix project lead hat - in the past all of the work here would be published on github.com/matrix-org, much as the original E2EE experiments were.  But given we want to avoid matrix-org becoming a dumping ground for experiments, I've published on github.com/element-hq for want of a better home.
 </blockquote>
 
-Once upon a time you may recall that the front page of matrix.org led with an animated diagram of how Matrix works (now relegated to the [concepts page](https://matrix.org/docs/matrix-concepts/elements-of-matrix/)):
+Once upon a time you may recall that the front page of matrix.org led with an animated diagram of how Matrix works (now relegated to the [concepts page](@/docs/matrix-concepts/elements-of-matrix/_index.md)):
 
 <link rel="stylesheet" href="/blog/2026/12/mxflow.css">
 <script src="/blog/2026/12/mxflow.js" defer></script>
