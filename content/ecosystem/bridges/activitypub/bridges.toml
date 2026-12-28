@@ -1,0 +1,28 @@
+[[bridges]]
+name = "Kazarma"
+maintainer = "Technostructures"
+summary = "A Matrix bridge to ActivityPub written in Elixir. It stands beside a Matrix homeserver as a federated ActivityPub server and creates puppet accounts to bridge direct messages, public outbox rooms, and Mobilizon groups."
+maturity = "Alpha"
+language = "Elixir"
+license = "AGPL-3.0-only"
+docs = "https://docs.kazar.ma"
+repo = "https://gitlab.com/technostructures/kazarma/kazarma"
+room = "#kazarma:matrix.org"
+featured = false
+privilege.platform = "User"
+privilege.matrix = "Homeserver Admin"
+[bridges.supports]
+direct_messages = true
+groups = true
+formatted_text = true
+message_media = true
+replies = true
+mentions = true
+threads = false
+redactions = true
+editing = false
+reactions = false
+presence = false
+typing_notifications = false
+read_receipts = false
+encryption = false
