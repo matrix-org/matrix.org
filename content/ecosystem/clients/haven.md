@@ -31,6 +31,7 @@ sliding_sync = "unknown"
 
 [extra.packages]
 windows_installer = "https://github.com/Haven-Organization/haven-desktop/releases/latest"
+macos_installer = "https://github.com/Haven-Organization/haven-desktop/releases/latest"
 flathub.app_id = "software.haven.HavenDesktop"
 other_linux_link = "https://github.com/Haven-Organization/haven-desktop/releases/latest"
 webapp = "https://app.haven.software"
