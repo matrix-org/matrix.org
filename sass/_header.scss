@@ -53,14 +53,14 @@
         @media screen and (max-width: 1149px) {
             position: fixed;
             z-index: 800;
-            top: 5.937rem;
+            top: var(--navbar-height);
             left: 0;
             right: 0;
 
             flex-direction: column;
             background-color: #000;
 
-            max-height: calc(100vh - 5.937rem);
+            max-height: calc(100vh - var(--navbar-height));
             overflow-y: auto;
         }
 
@@ -231,7 +231,7 @@
         &:checked~.page-overlay {
             position: fixed;
             z-index: 400;
-            top: 5.937rem;
+            top: var(--navbar-height);
             right: 0;
             bottom: 0;
             left: 0;
