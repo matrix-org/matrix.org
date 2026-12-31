@@ -274,3 +274,13 @@ maintainer = "urmaul"
 language = "TypeScript"
 license = "MIT"
 repository = "https://codeberg.org/urmaul/toot-feed-bot"
+
+[[integrations]]
+name = "matrix-veerswap-address-guard"
+description = """
+A lightweight Matrix bot that validates multi-chain cryptocurrency addresses offline and warns rooms when a destination tag or memo (XRP, XLM, TON) is required.
+"""
+maintainer = "VeerSwap"
+language = "TypeScript"
+licence = "MIT"
+repository = "https://github.com/naonao7k7k-cloud/matrix-veerswap-address-guard"
