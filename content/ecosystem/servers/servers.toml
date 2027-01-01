@@ -188,3 +188,13 @@ licence = "MPL-2.0"
 repository = "https://codeberg.org/matrix-venator/venator"
 room = "#venator:nexy7574.co.uk"
 language = "Go"
+
+[[servers]]
+name = "Vesicle"
+description = "A Matrix homeserver for Kubernetes, written in Go, with stateless services on PostgreSQL and NATS."
+author = "Vesicle"
+maturity = "Beta"
+language = "Go"
+licence = "PolyForm-Noncommercial-1.0.0"
+website = "https://www.vesicle.app"
+room = "#releases:vss.vesicle.app"
