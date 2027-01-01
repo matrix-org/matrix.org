@@ -5,12 +5,12 @@ title = "Sable"
 thumbnail = "sable.svg"
 maintainer = "SableClient"
 licence = "AGPL-3.0-or-later (with an additional permission)"
-maturity = "Beta"
+maturity = "Stable"
 repo = "https://git.sable.moe/SableClient/Sable-next"
 website = "https://sable.moe/"
 docs = "https://docs.sable.moe/"
 matrix_room = "#sable:sable.moe"
-featured = false
+featured = true
 
 [extra.features.1stable]
 e2ee = "supported"
