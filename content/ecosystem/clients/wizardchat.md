@@ -4,7 +4,7 @@ title = "WizardChat"
 [extra]
 thumbnail = "wizardchat.svg"
 maintainer = "Arian Farahani, Jan Philipp Kleinschmidt"
-licence = "AGPL-3.0"
+licence = "AGPL-3.0-or-later"
 maturity = "Beta"
 repo = "https://gitlab.com/wizardchat/wizardchat"
 website = "https://wizardchat.org"
@@ -28,13 +28,15 @@ image_packs = "supported"
 
 [extra.features.2experimental]
 voip_matrixrtc = "supported"
-sliding_sync = "unsupported"
+sliding_sync = "supported"
 
 [extra.packages]
 windows_installer = "https://gitlab.com/wizardchat/wizardchat/-/releases"
 macos_installer = "https://gitlab.com/wizardchat/wizardchat/-/releases"
+google_play_store.app_id = "org.wizardchat.android"
+flathub.app_id = "org.wizardchat.WizardChat"
 other_linux_link = "https://gitlab.com/wizardchat/wizardchat/-/releases"
 webapp = "https://app.wizardchat.org"
 +++
 
-A simple, secure and magical Matrix client to chat and meet with your friends.
+A Simple, Secure and Magical Matrix client to chat and meet with your friends.
